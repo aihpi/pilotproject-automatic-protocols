@@ -131,4 +131,4 @@ The protocol PDFs are typeset with justified text. Their conversion to plain tex
 
 ## 9. Reproducibility
 
-The full pipeline, the training and evaluation scripts, the exact dataset recipe and the run logs are published in the repository `aihpi/pilotproject-automatic-protocols`. The corpus itself, the derived datasets and the adapter weights are not part of the repository, since the recordings and protocols are not redistributable; the adapter is served to the app from HPI's model hub.
+The full pipeline, the training and evaluation scripts, the exact dataset recipe and the run logs are published in the repository `aihpi/pilotproject-automatic-protocols`. The corpus itself and the derived datasets are not part of the repository, since the recordings and protocols are not redistributable. The adapter weights are published and openly accessible as [`aihpi/gemma-4-31b-protokoll`](https://huggingface.co/aihpi/gemma-4-31b-protokoll); the adapter is served to the app from HPI's model hub.
