@@ -33,7 +33,7 @@ The cap was chosen by a sweep over otherwise identical runs:
 
 The 65k run fails because the loss materialises a `sequence x 262,144` vocabulary logits tensor; on one 80 GB H100 the fused Unsloth cross-entropy carries records up to about 50k tokens. Details of the runs are in `results/README.md`, of the datasets in `data/DATASETS.md`. A report written for readers outside the project, covering the corpus, the preparation pipeline, the quality filters and the training configuration, is in [`docs/training-report.md`](docs/training-report.md).
 
-The adapter itself is published as [`aihpi/gemma-4-31b-protokoll`](https://huggingface.co/aihpi/gemma-4-31b-protokoll), tagged `v1.0`. Its model card carries the prompt contract the adapter was trained on, which anything calling it has to reproduce. Access to the weights is granted on request while the terms of publication are settled; the card is readable without one.
+The adapter itself is published as [`aihpi/gemma-4-31b-protokoll`](https://huggingface.co/aihpi/gemma-4-31b-protokoll), tagged `v1.0`. Its model card carries the prompt contract the adapter was trained on, which anything calling it has to reproduce. The weights are openly accessible.
 
 ## Setup
 
